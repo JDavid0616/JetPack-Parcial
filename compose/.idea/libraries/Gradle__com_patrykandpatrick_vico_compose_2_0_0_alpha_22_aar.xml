@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: com.patrykandpatrick.vico:compose:2.0.0-alpha.22@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/db5248fb760e11745f4273fe25d224a2/transformed/compose-2.0.0-alpha.22/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/db5248fb760e11745f4273fe25d224a2/transformed/compose-2.0.0-alpha.22/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.patrykandpatrick.vico/compose/2.0.0-alpha.22/c33491d17bb903698dd3b9e4b5fcacb1c4958c0/compose-2.0.0-alpha.22-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.patrykandpatrick.vico/compose/2.0.0-alpha.22/469b8955b9c8320250b06226efe230a4e45f1e2c/compose-2.0.0-alpha.22-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
